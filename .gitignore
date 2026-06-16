@@ -1,0 +1,5 @@
+.env
+ticker_mapping.json
+musaffa_import_*.csv
+__pycache__/
+*.pyc
